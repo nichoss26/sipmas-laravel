@@ -136,7 +136,7 @@
             <div class="mt-4 text-center md:text-left">
                 <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-gradient-to-r from-blue-500/20 to-cyan-500/20 text-cyan-300 border border-cyan-500/30">
                     <i class="fas fa-code mr-1"></i>
-                    Development Version 1.0.0
+                    Deployment Version 1.0.0
                 </span>
             </div>
         </div>

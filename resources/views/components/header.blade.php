@@ -16,9 +16,7 @@
                         <span class="text-xl font-bold bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
                             SIPMAS
                         </span>
-                        <span class="text-xs text-cyan-300 font-medium bg-cyan-500/20 px-2 py-1 rounded-full border border-cyan-400/30">
-                            Beta
-                        </span>
+                        
                     </a>
                 </div>
             </div>
